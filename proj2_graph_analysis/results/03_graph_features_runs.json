@@ -1,0 +1,50 @@
+[
+  {
+    "run":"XGB96 (baseline)",
+    "n_features":263,
+    "val_auc":0.94847,
+    "best_iteration":468,
+    "minutes":2.5,
+    "vs_baseline":0.0
+  },
+  {
+    "run":"XGB96 + structural",
+    "n_features":290,
+    "val_auc":0.94863,
+    "best_iteration":455,
+    "minutes":2.8,
+    "vs_baseline":0.00016
+  },
+  {
+    "run":"XGB96 + label-based",
+    "n_features":281,
+    "val_auc":0.95193,
+    "best_iteration":319,
+    "minutes":2.0,
+    "vs_baseline":0.00346
+  },
+  {
+    "run":"XGB96 + both",
+    "n_features":308,
+    "val_auc":0.9516,
+    "best_iteration":313,
+    "minutes":2.3,
+    "vs_baseline":0.00313
+  },
+  {
+    "run":"XGB95 + both (graph instead of magic)",
+    "n_features":261,
+    "val_auc":0.94925,
+    "best_iteration":315,
+    "minutes":1.9,
+    "vs_baseline":0.00078
+  },
+  {
+    "run":"XGB96 + label-based (SHUFFLED labels)",
+    "n_features":281,
+    "val_auc":0.94868,
+    "best_iteration":526,
+    "minutes":3.2,
+    "vs_baseline":0.00021
+  }
+]
